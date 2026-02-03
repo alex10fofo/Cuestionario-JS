@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+
+    <div class="login-container" id="card">
+        <h1>Bienvenido</h1>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Usuario</label>
+                <input type="text" id="username" required placeholder="Ingresa tu usuario">
+            </div>
+            <div class="input-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" required placeholder="Contraseña">
+            </div>
+            <button type="submit">Iniciar Sesión</button>
+            <p id="mensaje-error" style="display: none; color: #ff4d4d; margin-top: 10px;">Usuario o contraseña incorrectos</p>
+        </form>
+    </div>
+
+    <script>
+    const USUARIOS_AUTORIZADOS = [
+        { user: "Alex", pass: "1234" },
+        { user: "Samuel", pass: "2026" },
+        { user: "Admin", pass: "root" },
+        { user: "Noah", pass: "Contraseña" },
+        { user: "Gabriel", pass: "Programacion" }
+    ];
+
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const userValue = document.getElementById('username').value;
+        const passValue = document.getElementById('password').value;
+        const errorMsg = document.getElementById('mensaje-error');
+        const card = document.getElementById('card'); 
+
+        const usuarioValido = USUARIOS_AUTORIZADOS.find(u => u.user === userValue && u.pass === passValue);
+
+        if (usuarioValido) {
+            localStorage.setItem('usuarioActivo', usuarioValido.user);
+
+            card.style.opacity = "0";
+            card.style.transform = "scale(0.8)";
+            card.style.transition = "all 0.5s ease";
+            
+            setTimeout(() => {
+                window.location.href = "formulario.html";
+            }, 500);
+        } else {
+            errorMsg.style.display = "block";
+            card.classList.add('shake');
+            
+            setTimeout(() => { 
+                errorMsg.style.display = "none"; 
+                card.classList.remove('shake');
+            }, 3000);
+        }
+    });
+</script>
+</body>
+</html>

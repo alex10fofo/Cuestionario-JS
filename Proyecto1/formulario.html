@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de JavaScript - Elite</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Misión: JavaScript</h1>
+        <form id="quizForm">
+            
+            <div class="pregunta-card">
+                <h3>1. ¿Qué es JavaScript?</h3>
+                <input type="radio" id="p1a" name="pregunta1" value="A"> <label for="p1a">Un lenguaje de programación</label><br>
+                <input type="radio" id="p1b" name="pregunta1" value="B"> <label for="p1b">Un sistema operativo</label><br>
+                <input type="radio" id="p1c" name="pregunta1" value="C"> <label for="p1c">Un navegador web</label><br>
+                <input type="radio" id="p1d" name="pregunta1" value="D"> <label for="p1d">Un editor de texto</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>2. ¿Forma correcta de declarar una variable?</h3>
+                <input type="radio" id="p2a" name="pregunta2" value="A"> <label for="p2a">var miVariable;</label><br>
+                <input type="radio" id="p2b" name="pregunta2" value="B"> <label for="p2b">variable miVariable;</label><br>
+                <input type="radio" id="p2c" name="pregunta2" value="C"> <label for="p2c">let = miVariable;</label><br>
+                <input type="radio" id="p2d" name="pregunta2" value="D"> <label for="p2d">constante miVariable;</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>3. ¿Cuál es el resultado de 5 + "5"?</h3>
+                <input type="radio" id="p3a" name="pregunta3" value="A"> <label for="p3a">10</label><br>
+                <input type="radio" id="p3b" name="pregunta3" value="B"> <label for="p3b">"55"</label><br>
+                <input type="radio" id="p3c" name="pregunta3" value="C"> <label for="p3c">NaN</label><br>
+                <input type="radio" id="p3d" name="pregunta3" value="D"> <label for="p3d">Error</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>4. ¿Qué función muestra un mensaje en la consola?</h3>
+                <input type="radio" id="p4a" name="pregunta4" value="A"> <label for="p4a">console.log()</label><br>
+                <input type="radio" id="p4b" name="pregunta4" value="B"> <label for="p4b">alert()</label><br>
+                <input type="radio" id="p4c" name="pregunta4" value="C"> <label for="p4c">prompt()</label><br>
+                <input type="radio" id="p4d" name="pregunta4" value="D"> <label for="p4d">document.write()</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>5. ¿Cuál es la diferencia entre let y const?</h3>
+                <input type="radio" id="p5a" name="pregunta5" value="A"> <label for="p5a">let para fijos, const para cambios</label><br>
+                <input type="radio" id="p5b" name="pregunta5" value="B"> <label for="p5b">let para cambios, const para fijos</label><br>
+                <input type="radio" id="p5c" name="pregunta5" value="C"> <label for="p5c">Son iguales</label><br>
+                <input type="radio" id="p5d" name="pregunta5" value="D"> <label for="p5d">No hay diferencia</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>6. ¿Qué es una función en JavaScript?</h3>
+                <input type="radio" id="p6a" name="pregunta6" value="A"> <label for="p6a">Un tipo de dato</label><br>
+                <input type="radio" id="p6b" name="pregunta6" value="B"> <label for="p6b">Bloque de código reutilizable</label><br>
+                <input type="radio" id="p6c" name="pregunta6" value="C"> <label for="p6c">Una variable constante</label><br>
+                <input type="radio" id="p6d" name="pregunta6" value="D"> <label for="p6d">Un operador lógico</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>7. ¿Qué es un array en JavaScript?</h3>
+                <input type="radio" id="p7a" name="pregunta7" value="A"> <label for="p7a">Un tipo de dato simple</label><br>
+                <input type="radio" id="p7b" name="pregunta7" value="B"> <label for="p7b">Una variable inmutable</label><br>
+                <input type="radio" id="p7c" name="pregunta7" value="C"> <label for="p7c">Una lista de valores</label><br>
+                <input type="radio" id="p7d" name="pregunta7" value="D"> <label for="p7d">Un operador de suma</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>8. ¿Qué es un objeto en JavaScript?</h3>
+                <input type="radio" id="p8a" name="pregunta8" value="A"> <label for="p8a">Colección de propiedades clave-valor</label><br>
+                <input type="radio" id="p8b" name="pregunta8" value="B"> <label for="p8b">Una variable fija</label><br>
+                <input type="radio" id="p8c" name="pregunta8" value="C"> <label for="p8c">Una lista simple</label><br>
+                <input type="radio" id="p8d" name="pregunta8" value="D"> <label for="p8d">Un operador lógico</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>9. ¿Cuál de estos es un bucle?</h3>
+                <input type="radio" id="p9a" name="pregunta9" value="A"> <label for="p9a">if / else</label><br>
+                <input type="radio" id="p9b" name="pregunta9" value="B"> <label for="p9b">switch</label><br>
+                <input type="radio" id="p9c" name="pregunta9" value="C"> <label for="p9c">function</label><br>
+                <input type="radio" id="p9d" name="pregunta9" value="D"> <label for="p9d">for / while</label><br>
+            </div>
+
+            <div class="pregunta-card">
+                <h3>10. ¿Qué es el DOM?</h3>
+                <input type="radio" id="p10a" name="pregunta10" value="A"> <label for="p10a">Document Object Model</label><br>
+                <input type="radio" id="p10b" name="pregunta10" value="B"> <label for="p10b">Data Object Model</label><br>
+                <input type="radio" id="p10c" name="pregunta10" value="C"> <label for="p10c">Direct Object Menu</label><br>
+                <input type="radio" id="p10d" name="pregunta10" value="D"> <label for="p10d">Document Only Method</label><br>
+            </div>
+
+            <button type="button" id="btnEnviar">Comprobar Calificación</button>
+            <button  type="button" id="btnRegresar" onclick="location.href='index.html'">Regresar</button>
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="uno.js"></script>
+
+</body>
+</html>
